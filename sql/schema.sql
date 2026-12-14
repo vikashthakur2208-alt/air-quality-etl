@@ -18,3 +18,9 @@ CREATE TABLE IF NOT EXISTS fact_measurements (
 );
 
 CREATE INDEX IF NOT EXISTS idx_fact_date ON fact_measurements(measured_date);
+
+-- Watermark for incremental loads: last measured_at_utc loaded
+CREATE TABLE IF NOT EXISTS pipeline_meta (
+    meta_key   TEXT PRIMARY KEY,
+    meta_value TEXT
+);
