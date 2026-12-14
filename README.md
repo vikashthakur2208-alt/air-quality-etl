@@ -73,7 +73,7 @@ air-quality-etl/
 ├── docker-compose.yml        # PostgreSQL 16 for the --postgres path
 ├── logs/
 │   ├── .gitkeep
-│   └── pipeline.log          # written on every run (gitignored)
+│   └── pipeline.log          # (created on run, gitignored)
 ├── run_extract.py            # fetch from OpenAQ -> data/raw/
 ├── run_pipeline.py           # transform + load (falls back to sample data)
 ├── requirements.txt
