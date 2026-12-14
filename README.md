@@ -147,7 +147,7 @@ pip install -r requirements-spark.txt   # also needs a JDK (Java 11/17) on PATH
 python scripts/run_spark_transform.py --rows 1000000
 ```
 
-> Status note: the PySpark code compiles but was **not executed** on the build machine (no JDK available, and the local Python was newer than current PySpark wheels support). It is kept out of the default `requirements.txt` and CI so the core pipeline stays light.
+> Status note: the PySpark code compiles but was **not executed** (verified 14 Dec 2026: Python 3.11 was present locally but no JDK/Java was available). It is kept out of the default `requirements.txt` and CI so the core pipeline stays light.
 
 ## Real API path
 
@@ -165,7 +165,7 @@ python run_pipeline.py   # loads the newest file in data/raw/
 ## Scheduling and CI
 
 - **CI** (`.github/workflows/ci.yml`): runs `pytest -v` on every push and pull request, then runs the pipeline twice (full + incremental) and asserts the fact table still holds 36 rows.
-- **Scheduled pipeline** (`.github/workflows/schedule.yml`): daily cron (`0 6 * * *` UTC) plus manual dispatch; runs the pipeline in incremental mode, runs the SQL quality checks, and uploads `logs/pipeline.log` as an artifact. Honest scope: without an `OPENAQ_API_KEY` secret configured, the scheduled run processes the committed demo dataset.
+- **Scheduled pipeline** (`.github/workflows/schedule.yml`): daily cron (`0 6 * * *` UTC) plus manual dispatch; runs the pipeline in incremental mode, runs the SQL quality checks, and uploads `logs/pipeline.log` as an artifact. Honest scope: without an `OPENAQ_API_KEY` secret configured, the scheduled run processes the committed demo dataset. Verified 14 Dec 2026: local `pytest -v` 8 passed; pipeline Rows in 41 / out 36 / dropped 5, Loaded 36 on two full runs (fact table still 36), Loaded 0 on two `--incremental` runs, `COUNT(*)` = 36; GitHub CI passed and a manual Scheduled pipeline dispatch passed with the `pipeline-log` artifact present.
 
 ## Data-quality rules
 
@@ -227,11 +227,11 @@ test_pandera_schema_rejects_null PASSED
 
 ## Known limitations
 
-- The OpenAQ endpoint paths/parameters follow the v3 docs at build time and may need checking against the current docs before live use; the scheduled workflow runs on demo data unless an API key secret is configured.
+- The OpenAQ endpoint paths/parameters follow the v3 docs at build time and may need checking against the current docs before live use; the real API path is untested with a live key (verified 14 Dec 2026: no `.env`/API key on the verification machine), and the scheduled workflow runs on demo data unless an API key secret is configured.
 - Single parameter (PM2.5) only; the valid range (0–1000) is tuned for PM2.5 in µg/m³.
 - The committed sample dataset is generated demo data for demonstration, not live readings.
-- SQLite is single-machine; the Postgres path is included but should be smoke-tested where Docker is available.
-- The PySpark transform mirrors the pandas rules but was not executed during this update (needs a JDK + compatible Python).
+- SQLite is single-machine; the Postgres path is code written, not yet run (verified 14 Dec 2026: Docker/podman absent on the verification machine, so the `--postgres` load was not executed).
+- The PySpark transform mirrors the pandas rules but is code written, not yet run (verified 14 Dec 2026: Python 3.11 was present locally but Java/JDK was absent, so the Spark run was not executed).
 - `v_wow_change` compares against 7 daily rows ago per location (LAG 7 over the daily view), not a strict calendar 7-day difference if days are missing.
 
 ## License
