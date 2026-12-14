@@ -1,0 +1,46 @@
+name: Scheduled pipeline
+
+# Daily scheduled run. Honest scope: this runs on the committed sample
+# dataset unless the OPENAQ_API_KEY repository secret is configured AND
+# location IDs in run_extract.py are updated for your account.
+on:
+  schedule:
+    - cron: "0 6 * * *"  # daily 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run pipeline (incremental)
+        env:
+          OPENAQ_API_KEY: ${{ secrets.OPENAQ_API_KEY }}
+        run: python run_pipeline.py --incremental
+      - name: Data-quality checks
+        run: |
+          python - << 'EOF'
+          import sqlite3
+          c = sqlite3.connect('data/air_quality.db')
+          for name, sql in [
+              ("row_count", "SELECT COUNT(*) FROM fact_measurements"),
+              ("null_values", "SELECT COUNT(*) FROM fact_measurements WHERE value IS NULL OR measured_at_utc IS NULL"),
+              ("out_of_range", "SELECT COUNT(*) FROM fact_measurements WHERE value < 0 OR value > 1000"),
+          ]:
+              print(name, c.execute(sql).fetchone()[0])
+          EOF
+      - name: Upload pipeline log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-log
+          path: logs/pipeline.log
+          if-no-files-found: ignore
