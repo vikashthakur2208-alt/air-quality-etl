@@ -1,0 +1,3 @@
+# Optional: only needed for the PySpark transform (scripts/run_spark_transform.py).
+# Requires a JDK (Java 11/17) on PATH. Kept separate so normal CI stays light.
+pyspark>=3.5

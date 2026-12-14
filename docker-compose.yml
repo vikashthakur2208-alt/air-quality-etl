@@ -1,0 +1,23 @@
+# PostgreSQL for the Air Quality ETL pipeline.
+#   docker compose up -d
+#   DATABASE_URL=postgresql+psycopg2://airquality:airquality@localhost:5432/air_quality python run_pipeline.py --postgres
+services:
+  postgres:
+    image: postgres:16
+    container_name: air-quality-postgres
+    environment:
+      POSTGRES_USER: airquality
+      POSTGRES_PASSWORD: airquality
+      POSTGRES_DB: air_quality
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airquality -d air_quality"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  postgres_data:
