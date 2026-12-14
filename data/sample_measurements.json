@@ -1,0 +1,371 @@
+[
+  {
+    "date": {
+      "utc": "2026-12-01T00:00:00Z"
+    },
+    "value": 136.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T03:00:00Z"
+    },
+    "value": 145.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T06:00:00Z"
+    },
+    "value": 154.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T09:00:00Z"
+    },
+    "value": 142.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T12:00:00Z"
+    },
+    "value": 151.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T15:00:00Z"
+    },
+    "value": 139.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T18:00:00Z"
+    },
+    "value": 148.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T21:00:00Z"
+    },
+    "value": 136.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T00:00:00Z"
+    },
+    "value": 69.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T03:00:00Z"
+    },
+    "value": 78.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T06:00:00Z"
+    },
+    "value": 87.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T09:00:00Z"
+    },
+    "value": 75.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T12:00:00Z"
+    },
+    "value": 84.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T15:00:00Z"
+    },
+    "value": 72.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T18:00:00Z"
+    },
+    "value": 81.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T21:00:00Z"
+    },
+    "value": 69.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T00:00:00Z"
+    },
+    "value": 53.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T03:00:00Z"
+    },
+    "value": 62.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T06:00:00Z"
+    },
+    "value": 71.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T09:00:00Z"
+    },
+    "value": 59.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T12:00:00Z"
+    },
+    "value": 68.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T15:00:00Z"
+    },
+    "value": 56.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T18:00:00Z"
+    },
+    "value": 65.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T21:00:00Z"
+    },
+    "value": 53.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T00:00:00Z"
+    },
+    "value": 136.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T06:00:00Z"
+    },
+    "value": 154.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T12:00:00Z"
+    },
+    "value": 151.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T18:00:00Z"
+    },
+    "value": 148.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T00:00:00Z"
+    },
+    "value": 69.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T06:00:00Z"
+    },
+    "value": 87.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T12:00:00Z"
+    },
+    "value": 84.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T18:00:00Z"
+    },
+    "value": 81.0,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T00:00:00Z"
+    },
+    "value": 53.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T06:00:00Z"
+    },
+    "value": 71.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T12:00:00Z"
+    },
+    "value": 68.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-02T18:00:00Z"
+    },
+    "value": 65.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T00:00:00Z"
+    },
+    "value": 136.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T05:00:00Z"
+    },
+    "value": -5.0,
+    "location": "Bengaluru - Silk Board",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T05:00:00Z"
+    },
+    "value": null,
+    "location": "Mumbai - Bandra",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "2026-12-01T05:00:00Z"
+    },
+    "value": 1500.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  },
+  {
+    "date": {
+      "utc": "not-a-date"
+    },
+    "value": 90.0,
+    "location": "Delhi - ITO",
+    "unit": "µg/m³",
+    "parameter": "pm25"
+  }
+]
